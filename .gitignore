@@ -1,0 +1,61 @@
+# ArcMark-specific
+CLAUDE.md
+plan.md
+.claude/
+.legacy/
+.plan/
+experiments/results/
+results/
+
+# Cluster + experiment artifacts
+external/
+slurm-*.out
+slurm-*.err
+debug_*
+claude_chat.py
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ruff
+.ruff_cache/
+
+# mypy
+.mypy_cache/
+
+# Local secrets (copy from .env.example)
+.env
